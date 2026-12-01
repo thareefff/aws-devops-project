@@ -70,6 +70,11 @@ jobs:
       - name: Terraform Initialize
         run: terraform init -input=false
 
+      - name: Check Terraform Workspace
+        run: terraform workspace show
+
+      - name: Check Terraform State
+        run: terraform state list
+
       - name: Terraform Plan
         run: terraform plan -input=false -no-color
-
