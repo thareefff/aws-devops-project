@@ -70,6 +70,9 @@ jobs:
       - name: Terraform Initialize
         run: terraform init -input=false
 
+      - name: Verify Terraform Backend
+        run: cat .terraform/terraform.tfstate
+
       - name: Check Terraform Workspace
         run: terraform workspace show
 
