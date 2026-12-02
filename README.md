@@ -146,5 +146,6 @@ Server: nginx
 - Improve CI dependency and action-version maintenance.
 
 ## Author
+Mohammed Thareef R
 
 AWS DevOps Learning Project
