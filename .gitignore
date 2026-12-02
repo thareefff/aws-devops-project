@@ -7,3 +7,4 @@
 *.key
 crash.log
 crash.*.log
+/terraform/terraform-state-backup.json
