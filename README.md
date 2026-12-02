@@ -1,5 +1,5 @@
 
-# AWS DevOps Project
+# AWS Infrastructure Automation and CI/CD Pipeline Using Terraform and GitHub Actions
 
 An AWS infrastructure automation project using Terraform, GitHub Actions, and AWS IAM OIDC authentication. The project provisions an EC2 web server running Nginx and validates infrastructure changes through an automated CI pipeline.
 
